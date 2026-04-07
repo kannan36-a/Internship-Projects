@@ -1,0 +1,133 @@
+Task 1 – Foundations of Cybersecurity
+
+
+Cybersecurity Basics
+
+• CIA Triad is the core concept of cybersecurity consisting of three principles:
+– Confidentiality: ensures that data is accessed only by authorized users using methods like passwords and encryption
+– Integrity: ensures that data remains accurate and is not altered, maintained using hashing and digital signatures
+– Availability: ensures systems and data are accessible when needed using backups and proper system design
+
+• Example: In a hospital system, data must be confidential (only doctors access), maintain integrity (no wrong changes), and be available at all times
+
+• Common Threats:
+– Phishing: fake emails or websites used to steal login credentials
+– Malware: malicious software that damages or gains control of a system
+– DDoS: flooding a server with traffic to make it unavailable
+– SQL Injection: inserting malicious queries into input fields to access databases
+– Brute Force: trying multiple password combinations to gain access
+– Ransomware: encrypts data and demands payment to restore it
+
+• Attack Vectors (methods of attack):
+– Social Engineering: manipulating users to reveal sensitive information
+– Wireless Attacks: exploiting weak or unsecured WiFi networks
+– Insider Threats: risks from employees, either intentional or accidental
+
+Networking Basics
+
+• OSI Model is a 7-layer model used to understand network communication:
+– Application: provides services like HTTP, FTP
+– Presentation: handles encryption and data format
+– Session: manages connections between systems
+– Transport: ensures data delivery using TCP/UDP
+– Network: handles IP addressing and routing
+– Data Link: manages MAC addressing and frames
+– Physical: deals with cables and signals
+
+• TCP/IP Model is the practical networking model used on the internet:
+– Application layer: HTTP, HTTPS, DNS
+– Transport layer: TCP (reliable), UDP (fast)
+– Internet layer: IP, ICMP
+– Network access layer: Ethernet, WiFi
+
+• DNS (Domain Name System):
+– Converts domain names into IP addresses
+– Example: google.com → IP address
+
+• HTTP vs HTTPS:
+– HTTP is not secure and data is not encrypted
+– HTTPS uses SSL/TLS encryption to secure communication
+
+• IP Addressing:
+– IPv4: 32-bit address (e.g., 192.168.1.1)
+– IPv6: 128-bit address for larger networks
+– Private IP ranges: 10.x.x.x, 172.16.x.x, 192.168.x.x
+– NAT: allows multiple devices to share one public IP
+
+Linux Fundamentals
+
+• Linux is widely used in cybersecurity, especially Kali Linux
+
+• Basic Commands:
+– pwd: shows current directory
+– ls: lists files
+– ls -la: detailed file listing
+– cd: change directory
+– cd ..: move to parent directory
+
+• File Permissions:
+– chmod is used to change permissions
+– chmod 755 gives full access to owner and read/execute to others
+– chmod +x adds execute permission
+– Permissions include read (r), write (w), execute (x)
+
+• Package Management:
+– sudo apt update: updates package list
+– sudo apt upgrade: upgrades packages
+– sudo apt install: installs software
+
+• Networking Commands:
+– ip a: shows IP address
+– ping: checks connectivity
+– netstat: shows open ports
+– nslookup: DNS lookup
+
+Cryptography Basics
+
+• Cryptography is used to protect data using encryption and hashing
+
+• Encryption Types:
+– Symmetric: same key for encryption and decryption (fast, e.g., AES)
+– Asymmetric: uses public and private keys (e.g., RSA)
+
+• Hashing:
+– One-way process that converts data into fixed-length output
+– MD5: insecure
+– SHA-1: outdated
+– SHA-256: secure and widely used
+
+• SSL/TLS and Certificates:
+– SSL/TLS secures communication (used in HTTPS)
+– Digital certificates verify identity of websites
+– Certificate Authorities issue these certificates
+
+• OpenSSL is used for encryption, decryption, and key generation
+
+Tools
+
+• Wireshark: used for capturing and analyzing network traffic
+• Nmap: used for scanning networks and identifying open ports
+• Burp Suite: used for testing web application security
+• Netcat: used for network communication and debugging
+
+Lab Setup
+
+• VirtualBox used as hypervisor
+• Kali Linux used as attacker machine
+• Metasploitable2 used as vulnerable machine
+• DVWA used for web application testing
+
+• Network configured as host-only to ensure safe and isolated environment
+
+• IP addresses checked using:
+– ip a (Kali Linux)
+– ifconfig (Metasploitable2)
+
+Final Understanding
+
+• Learned core cybersecurity principles (CIA triad)
+• Understood common threats and attack methods
+• Gained knowledge of networking concepts and models
+• Practiced basic Linux commands and system usage
+• Learned basics of cryptography and security mechanisms
+• Built a safe lab environment for practical learning
